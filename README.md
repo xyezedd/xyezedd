@@ -1,8 +1,30 @@
-# Halo, aku xyezedd 👋
+<h1 align="center">
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=26&duration=3000&pause=800&color=65E6BE&center=true&vCenter=true&width=620&height=55&lines=Pengembang+Python+%26+alat+bantu+riset;Membangun+Hydra+untuk+Hackathon+303+IMPHNEN" alt="Xyezed">
+</h1>
 
-Aku membangun aplikasi web dan alat bantu riset dengan Python.
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=xyezedd&style=flat-square&color=65e6be&label=Dilihat" alt="Jumlah kunjungan profil">
+  <a href="https://github.com/xyezedd?tab=followers"><img src="https://img.shields.io/github/followers/xyezedd?style=flat-square&color=65e6be&label=Pengikut" alt="Jumlah pengikut"></a>
+</p>
 
-### Proyek pilihan
+<p align="center">
+  Halo, aku <b>Xyezed</b> &mdash; aku membangun aplikasi web dan alat bantu riset dengan Python.
+</p>
+
+## 🛠️ Teknologi
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI">
+  <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust">
+  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter">
+  <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart">
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite">
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker">
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
+</p>
+
+## 📌 Proyek pilihan
 
 | Proyek | Yang dikerjakan |
 | --- | --- |
@@ -10,7 +32,17 @@ Aku membangun aplikasi web dan alat bantu riset dengan Python.
 | [Gravida](https://github.com/xyezedd/Gravida) | Aplikasi skrining dini risiko kehamilan dengan Kartu Skor Poedji Rochjati (KSPR). |
 | [Belajar](https://github.com/xyezedd/Belajar) | Latihan dasar Python. |
 
-### Aktivitas GitHub
+## 📈 Aktivitas
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=xyezedd&bg_color=0d1117&color=65e6be&line=65e6be&point=ffffff&hide_border=true&area=true&area_color=65e6be&radius=8" alt="Grafik aktivitas kontribusi">
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=xyezedd&hide_border=true&background=0d1117&ring=65e6be&fire=65e6be&currStreakLabel=65e6be&sideLabels=c9d1d9&dates=8b949e&currStreakNum=c9d1d9&sideNums=c9d1d9&stroke=21262d" alt="Statistik runtun kontribusi">
+</p>
+
+## 🐍 Kalender kontribusi
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xyezedd/xyezedd/contribution-art/snake-dark.svg">
