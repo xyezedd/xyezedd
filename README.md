@@ -42,9 +42,16 @@
   <img src="https://streak-stats.demolab.com/?user=xyezedd&hide_border=true&background=0d1117&ring=65e6be&fire=65e6be&currStreakLabel=65e6be&sideLabels=c9d1d9&dates=8b949e&currStreakNum=c9d1d9&sideNums=c9d1d9&stroke=21262d" alt="Statistik runtun kontribusi">
 </p>
 
-## 🐍 Kalender kontribusi
+## 🐍 Snake
+
+![Ular memakan 60 buah, tumbuh panjang, lalu menabrak ekornya sendiri.](./snake.gif)
+
+<details>
+<summary>Lihat animasi kalender kontribusi GitHub</summary>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xyezedd/xyezedd/contribution-art/snake-dark.svg">
   <img alt="Animasi ular yang bergerak di atas kalender kontribusi GitHub xyezedd" src="https://raw.githubusercontent.com/xyezedd/xyezedd/contribution-art/snake.svg">
 </picture>
+
+</details>
