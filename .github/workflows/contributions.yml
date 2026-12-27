@@ -1,0 +1,41 @@
+name: Animasi kontribusi
+
+on:
+  schedule:
+    - cron: '23 1 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: contribution-art
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3.5.0
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            ${{ runner.temp }}/snake.svg?palette=github-light&color_snake=#067d68
+            ${{ runner.temp }}/snake-dark.svg?palette=github-dark&color_snake=#65e6be
+      - name: Publikasikan SVG
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          if git ls-remote --exit-code --heads origin contribution-art; then
+            git fetch origin contribution-art
+            git switch -c contribution-art FETCH_HEAD
+          else
+            git switch --orphan contribution-art
+          fi
+          cp "$RUNNER_TEMP/snake.svg" "$RUNNER_TEMP/snake-dark.svg" .
+          git add snake.svg snake-dark.svg
+          if ! git diff --cached --quiet; then
+            git commit -m 'Perbarui animasi kontribusi'
+            git push origin HEAD:contribution-art
+          fi
