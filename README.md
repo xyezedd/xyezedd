@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  Halo, aku <b>Xyezed</b> &mdash; aku membangun aplikasi web dan alat bantu riset dengan Python.
+  Halo, aku <b>Xyezed</b> &mdash; aku membangun web, aplikasi, iot, dan machine learning untuk solved urgensi nyata.
 </p>
 
 ## 🛠️ Teknologi
