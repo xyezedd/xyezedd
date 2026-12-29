@@ -38,7 +38,6 @@
 <p>
   <img src="https://img.shields.io/badge/SQL-475569?style=for-the-badge" alt="SQL">
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL">
-  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite">
 </p>
 
 ### IoT
